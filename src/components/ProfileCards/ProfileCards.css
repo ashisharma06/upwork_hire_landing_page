@@ -1,0 +1,95 @@
+.profile-cards{
+    /* background-color: chocolate; */
+    width: 83%;
+    margin: 10px auto;
+    padding: 10px;
+}
+
+.profile-container{
+    /* background-color: aqua; */
+    padding: 20px;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 30px;
+    margin: 40px 0px 0px;
+}
+
+.profile-card-heading h2{
+    color: #181818;
+}
+
+.cards{
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+    border-radius: 8px;
+}
+
+
+.cards img{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+}
+
+.cards .rate{
+    display: flex;
+    align-items: end;
+    color: #181818;
+}
+
+.title{
+    /* background-color: cyan; */
+    text-align: center;
+    line-height: 30px;
+    font-size: 20px;
+    color: #181818;
+}
+
+.rating{
+    color: #676767;
+    font-size: 17px;
+}
+
+.skills-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 7px;
+    gap: 8px;
+    margin-bottom: 10px;
+    align-items: center;
+    /* width: 300px; */
+}
+
+.skill-tag{
+    background-color: #e9e9e9;
+    color: #676767;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.see-more-btn{
+    width: 122px;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #108a00;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.see-more-btn:hover{
+    background-color: #14a800;
+}
+
+@media (max-width:1450px) {
+    .profile-container{
+        overflow: scroll;
+    }
+}

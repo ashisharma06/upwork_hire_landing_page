@@ -1,0 +1,72 @@
+.quote{
+    background: #13544e;
+    width: 100%;
+    padding: 40px;
+}
+
+.quote-container{
+    /* background-color: #fff; */
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 40px;
+    padding: 20px;
+}
+
+.quote-container img{
+    width: 100px;
+    color: #fff;
+}
+
+
+
+.quote-container h3{
+    font-size: 30px;
+    color: #fff;
+    font-weight: 400;
+}
+
+
+.qoute-media{
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 400px;
+    gap: 30px;
+    padding: 5px;
+}
+
+.qoute-media img{
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+}
+
+.quote-media-about{
+    display: flex;
+    flex-direction: column;
+    font-size: 17px;
+}
+
+.quote-media-about span{
+    color: #fff;
+
+}
+
+@media (max-width:780px) {
+    .quote-container h3{
+        font-size: 20px;
+    }
+}
+
+@media (max-width:500px) {
+    .quote-container h3{
+        font-size: 15px;
+    }
+    .quote-media-about span{
+        font-size: x-small
+    }
+}

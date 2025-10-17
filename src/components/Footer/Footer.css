@@ -1,0 +1,256 @@
+.footer {
+    /* background-color: coral; */
+    padding: 30px;
+}
+
+.footer-container {
+    background-color: #181818;
+    width: 90%;
+    margin: 0 auto;
+    padding: 60px;
+    border-radius: 10px;
+}
+
+/* --- Top Footer Columns (Main Navigation) --- */
+.top-footer-columns {
+    /* background-color: rgb(174, 0, 255); */
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+    line-height: 30px;
+}
+
+.top-footer-columns li {
+    font-size: 17px;
+}
+
+.top-footer-columns ul li {
+    list-style-type: none;
+}
+
+.top-footer-columns ul li a {
+    color: #fff;
+}
+
+.top-footer-columns ul li a:hover {
+    text-decoration: underline;
+}
+
+/* --- Footer Social Section --- */
+.footer-social {
+    /* background-color: darkcyan; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+
+.footer-left-social {
+    /* background-color: darkgreen; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    max-width: 600px;
+    gap: 20px;
+}
+
+.footer-left-social span {
+    font-size: 16px;
+    color: #a5a5a5;
+    font-weight: 600;
+}
+
+.footer-left-social .social-icons {
+    /* background-color: hotpink; */
+    width: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2px;
+}
+
+
+.footer-right-social {
+    /* background-color: rgb(48, 34, 15); */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 12px;
+    min-width: 250px;
+}
+
+.footer-right-social span {
+    font-size: 16px;
+    color: #a5a5a5;
+    font-weight: 600;
+}
+
+.os-icons {
+    display: flex;
+    justify-content: space-between;
+    width: 90px;
+    font-size: 20px;
+    /* background-color: magenta; */
+    padding: 2px;
+}
+
+.footer-social-border {
+    width: 96%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    border: none;
+    height: 1px;
+    background-color: #a5a5a5;
+}
+
+/* --- Footer Bottom Section (Copyright and Links) --- */
+.footer-bottom {
+    /* background-color: cadetblue; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95%;
+    margin: 0 auto;
+    padding: 5px;
+}
+
+
+.footer-left-bottom span {
+    font-size: 17px;
+    color: #fff;
+}
+
+.footer-right-bottom {
+    /* background-color: yellow; */
+    width: 1000px;
+}
+
+.footer-right-bottom ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-right-bottom ul li {
+    font-size: 17px;
+    list-style-type: none;
+}
+
+.footer-right-bottom ul li a {
+    color: #fff;
+    font-size: 16px;
+}
+
+.footer-right-bottom ul li a:hover {
+    text-decoration: underline;
+}
+
+/* ======================================= */
+/* ====== MEDIA QUERIES FOR RESPONSIVENESS ====== */
+/* ======================================= */
+
+/* --- Tablet and Smaller Desktops (Max width 992px) --- */
+@media (max-width: 992px) {
+    .footer-container {
+        padding: 40px 30px; /* Reduced padding */
+    }
+
+    /* Stack the four main columns into two rows of two */
+    .top-footer-columns {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: flex-start; /* Align columns to the start */
+    }
+
+    .footer-clients,
+    .footer-talents,
+    .footer-resources,
+    .footer-company {
+        /* Make each column take approximately 50% of the container width,
+           allowing for a little gap between them. */
+        flex-basis: calc(50% - 20px);
+    }
+    
+    /* Adjust spacing and font size in the bottom section */
+    .footer-right-bottom {
+        width: auto; /* Allow width to be determined by content */
+    }
+
+    .footer-right-bottom ul {
+        flex-wrap: wrap;
+        justify-content: flex-end; /* Align links to the right */
+        gap: 10px 20px;
+    }
+}
+
+/* --- Mobile Devices (Max width 600px) --- */
+@media (max-width: 600px) {
+    .footer {
+        padding: 15px; /* Smaller overall padding */
+    }
+
+    .footer-container {
+        width: 100%; /* Full width on mobile */
+        padding: 30px 15px;
+    }
+
+    /* Stack the four main columns vertically */
+    .top-footer-columns {
+        flex-direction: column;
+        gap: 20px;
+        margin: 10px 0;
+    }
+
+    .top-footer-columns ul {
+        padding-left: 0; /* Remove default list padding */
+    }
+
+    /* Stack the social and mobile app sections */
+    .footer-social {
+        flex-direction: column;
+        align-items: flex-start; /* Align items to the left */
+        gap: 15px;
+        margin: 20px 0;
+    }
+
+    .footer-left-social {
+        padding: 0;
+        gap: 10px;
+        /* Ensure social icons don't wrap onto a new line if the text is short */
+        flex-wrap: nowrap;
+    }
+
+    .footer-right-social {
+        padding: 0;
+        min-width: unset; /* Remove minimum width */
+    }
+
+    /* Stack the copyright and policy links vertically */
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        width: 100%;
+        margin: 0;
+    }
+
+    .footer-left-bottom span {
+        font-size: 15px;
+    }
+
+    .footer-right-bottom {
+        width: 100%;
+    }
+
+    .footer-right-bottom ul {
+        flex-direction: column; /* Stack policy links */
+        align-items: flex-start;
+        gap: 8px;
+        padding-left: 0;
+    }
+
+    .footer-right-bottom ul li a {
+        font-size: 15px;
+    }
+}
